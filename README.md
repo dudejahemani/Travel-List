@@ -8,15 +8,19 @@ Travel List is a user-friendly web application built with React that helps trave
 
 ## ✨ Features
 
-- **Travel Planning**: Create and organize travel plans
-- **Packing Lists**: Manage what to pack for different trips
-- **Destination Management**: Keep track of places you want to visit
+- **Smart Packing Lists**: Add items with customizable quantities (1-20 items)
+- **Task Management**: Mark items as packed/unpacked with checkbox functionality
+- **Progress Tracking**: Real-time statistics showing completion percentage
+- **Item Organization**: Sort items by input order, description, or packed status
+- **Quantity Control**: Set specific quantities for each travel item
+- **Visual Feedback**: Strikethrough text for completed items
+- **List Management**: Delete individual items or clear entire list
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
-- **Modern UI**: Clean and intuitive user interface
+- **Modern UI**: Clean and intuitive user interface with emojis
 
 ## 🛠️ Technologies Used
 
-- **Frontend**: React.js
+- **Frontend**: React.js with Hooks (useState)
 - **Styling**: CSS3
 - **Build Tool**: Create React App
 - **Package Manager**: npm
@@ -61,12 +65,46 @@ Travel List is a user-friendly web application built with React that helps trave
 travel-list/
 ├── public/          # Static files
 ├── src/             # Source code
-│   ├── App.js       # Main application component
+│   ├── App.js       # Main application component with all features
 │   ├── index.js     # Application entry point
 │   └── index.css    # Global styles
 ├── package.json     # Dependencies and scripts
 └── README.md        # Project documentation
 ```
+
+## 🎯 Core Functionality
+
+### Item Management
+- **Add Items**: Enter item description and select quantity (1-20)
+- **Quantity Control**: Each item can have different quantities
+- **Delete Items**: Remove individual items with ❌ button
+- **Clear List**: Option to remove all items at once
+
+### Task Tracking
+- **Checkbox System**: Mark items as packed/unpacked
+- **Visual Indicators**: Completed items show strikethrough text
+- **Status Updates**: Real-time packing status updates
+
+### Progress Monitoring
+- **Item Count**: Total number of items in the list
+- **Completion Stats**: Number of packed items
+- **Percentage Display**: Visual progress indicator
+- **Motivational Messages**: Encouraging feedback based on progress
+
+### Organization Features
+- **Sorting Options**: 
+  - Input order (default)
+  - Alphabetical by description
+  - Packed status (completed first/last)
+- **Dynamic Updates**: List updates in real-time
+
+## 🎨 User Interface
+
+- **Logo**: 🌴 Far Away 🧳 - Travel-themed branding
+- **Form Section**: Clean input form with quantity selector
+- **List Display**: Organized item list with action buttons
+- **Statistics Footer**: Progress information and motivational text
+- **Responsive Design**: Optimized for all screen sizes
 
 ## 🤝 Contributing
 
